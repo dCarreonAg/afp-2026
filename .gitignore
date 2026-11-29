@@ -1,0 +1,22 @@
+# Lecture slides (course material, not mine to publish)
+slides/
+*.pdf
+
+# Racket
+compiled/
+*.zo
+*.dep
+
+# Haskell
+dist-newstyle/
+.stack-work/
+*.hi
+*.o
+*.dyn_hi
+*.dyn_o
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
